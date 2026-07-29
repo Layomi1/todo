@@ -1,0 +1,68 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --background_img: url("../public/header-bg.jpeg");
+}
+body {
+  font-family: "Poppins", sans-serif;
+}
+.header {
+  padding: 20px;
+  background-image: var(--background_img);
+}
+.todo-tabs {
+  padding: 15px 20px;
+}
+.todo-tabs input {
+  padding-left: 5px;
+}
+.todo-tab {
+  padding: 10px;
+}
+.todo-btn {
+  padding: 5px 10px;
+}
+
+.add_form {
+  padding: 0 20px;
+}
+.add_form button {
+  background-image: var(--background_img);
+  padding: 2px 4px;
+}
+.add_form input {
+  padding-left: 8px;
+}
+.add_form button {
+  background-image: var(--background_img);
+  padding: 2px 4px;
+}
+.add_form button span {
+  margin-left: 5px;
+}
+.todo-container {
+  padding-bottom: 80px;
+}
+.todo-list {
+  padding: 0 20px;
+}
+.todo-item {
+  padding: 20px 15px;
+}
+.status-bar {
+  background-image: var(--background_img);
+  padding: 20px;
+}
+.status-bar button {
+  padding: 10px 20px;
+}
+.status-bar span {
+  padding: 5px 8px;
+}
